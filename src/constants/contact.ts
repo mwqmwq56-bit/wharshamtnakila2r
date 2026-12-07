@@ -1,7 +1,7 @@
-export const WORKSHOP_PHONE = "0509201536";
-export const WORKSHOP_PHONE_INTL = "+966509201536";
-export const WORKSHOP_PHONE_DISPLAY = "0509201536";
-export const WHATSAPP_RAW_NUMBER = "966509201536";
+export const WORKSHOP_PHONE = "0507655296";
+export const WORKSHOP_PHONE_INTL = "+966507655296";
+export const WORKSHOP_PHONE_DISPLAY = "0507655296";
+export const WHATSAPP_RAW_NUMBER = "966507655296";
 
 export const createWhatsAppLink = (message?: string) => {
   const defaultMsg = "السلام عليكم، أحتاج خدمة ورشة متنقلة لصيانة سيارتي في موقعي.";
