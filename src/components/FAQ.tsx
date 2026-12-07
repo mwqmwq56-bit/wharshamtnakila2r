@@ -63,6 +63,8 @@ export const FAQ: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggle(idx)}
+                  aria-expanded={isOpen}
+                  aria-controls={`faq-answer-${idx}`}
                   className="w-full py-4 px-5 text-right flex items-center justify-between gap-4 font-bold text-white hover:text-amber-400 transition-colors"
                 >
                   <span className="text-sm sm:text-base">{faq.q}</span>
@@ -72,11 +74,13 @@ export const FAQ: React.FC = () => {
                     }`}
                   />
                 </button>
-                {isOpen && (
-                  <div className="px-5 pb-5 pt-1 text-sm text-neutral-300 leading-relaxed border-t border-neutral-800/80 bg-neutral-900/30">
-                    {faq.a}
-                  </div>
-                )}
+                <div
+                  id={`faq-answer-${idx}`}
+                  hidden={!isOpen}
+                  className="px-5 pb-5 pt-1 text-sm text-neutral-300 leading-relaxed border-t border-neutral-800/80 bg-neutral-900/30"
+                >
+                  {faq.a}
+                </div>
               </div>
             );
           })}

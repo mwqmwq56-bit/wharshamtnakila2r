@@ -75,7 +75,7 @@ export const HowItWorks: React.FC = () => {
         {/* Core Promises Banner */}
         <div className="bg-gradient-to-r from-amber-500/10 via-neutral-900 to-emerald-500/10 border border-neutral-800 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center md:text-right">
-            <h4 className="text-xl font-bold text-white">هل تواجه حالة طوارئ على الطريق الآن؟</h4>
+            <h3 className="text-xl font-bold text-white">هل تواجه حالة طوارئ على الطريق الآن؟</h3>
             <p className="text-neutral-300 text-sm">فرقنا المتنقلة موزعة استراتيجياً لسرعة الوصول لأي موقع في المدينة</p>
           </div>
 

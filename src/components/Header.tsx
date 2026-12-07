@@ -18,7 +18,7 @@ export const Header: React.FC = () => {
         </a>
 
         {/* Zone 2: Navigation Links */}
-        <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-neutral-300">
+        <nav aria-label="التنقل الرئيسي" className="hidden lg:flex items-center gap-7 text-sm font-medium text-neutral-300">
           <a href="#services" className="hover:text-amber-400 transition-colors whitespace-nowrap shrink-0">
             الخدمات
           </a>
